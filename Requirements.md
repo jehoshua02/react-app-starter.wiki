@@ -6,6 +6,7 @@
 
 ## Build
 + [ ] compile es6 and jsx
++ [ ] linting
 + [ ] watch and rebuild
 
 ## Test
