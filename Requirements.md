@@ -11,9 +11,14 @@
 ## Test
 + [ ] compile and run tests in any browser
 + [ ] tests co-located with source files
-+ [ ] watch and run tests
 + [ ] tests compiled similar to source
++ [ ] watch and run tests
 
 ## Server
 + [ ] dev server
 + [ ] hot module replacement
+
+## Reusable
++ [ ] cli tool
++ [ ] app depends on cli tool
++ [ ] cli tool depends on all the other stuff
