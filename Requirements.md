@@ -5,6 +5,7 @@
 + [ ] sensible folder structure
 
 ## Build
++ [ ] static type checking
 + [ ] compile es6 and jsx
 + [ ] linting
 + [ ] watch and rebuild
